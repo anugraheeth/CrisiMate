@@ -1,3 +1,6 @@
 [submodule "Web"]
 	path = Web
 	url = https://github.com/anugraheeth/CrisiMateWeb
+[submodule "Backend"]
+	path = Backend
+	url = https://github.com/anugraheeth/CrisisMateBackend
